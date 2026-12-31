@@ -73,6 +73,12 @@ Not tested: Adobe Acrobat/Reader and Apple Preview, which are not available on t
 - **Ghostscript round trip**: `gs -sDEVICE=pdfwrite` keeps the font widths, and text extraction is
   the same before and after it, for a vocalized Hebrew page.
 
+## Follow-up: Arabic-Indic numbers (#4544)
+
+[numbers/](numbers/README.md) holds the measurements for a follow-up fix of
+[#4544](https://github.com/tesseract-ocr/tesseract/issues/4544): `ResultIterator` returned numbers
+with Arabic-Indic digits reversed in right-to-left text, in every output format.
+
 ## Reproducing
 
 Requirements: a Tesseract build (upstream and patched), the traineddata for `ara heb fas urd eng`

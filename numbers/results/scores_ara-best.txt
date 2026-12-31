@@ -1,0 +1,13 @@
+an_freeserif   num 0/28 rev 0 words 43/73 cer 0.285 | num 0/28 rev 0 words 43/73 cer 0.287
+an_freeserif_tilt num 0/28 rev 0 words 44/73 cer 0.276 | num 0/28 rev 0 words 44/73 cer 0.273
+an_kufi        num 0/28 rev 0 words 44/73 cer 0.276 | num 0/28 rev 0 words 44/73 cer 0.278
+an_kufi_tilt   num 0/28 rev 0 words 43/73 cer 0.287 | num 0/28 rev 0 words 43/73 cer 0.285
+an_mss         num 0/28 rev 0 words 43/73 cer 0.322 | num 0/28 rev 0 words 43/73 cer 0.322
+an_mss_tilt    num 0/28 rev 0 words 43/73 cer 0.320 | num 0/28 rev 0 words 43/73 cer 0.318
+an_naskh       num 0/28 rev 0 words 44/73 cer 0.273 | num 0/28 rev 0 words 44/73 cer 0.271
+an_naskh_tilt  num 0/28 rev 0 words 44/73 cer 0.278 | num 0/28 rev 0 words 44/73 cer 0.276
+an_sans        num 0/28 rev 0 words 44/73 cer 0.280 | num 0/28 rev 0 words 44/73 cer 0.290
+an_sans_tilt   num 0/28 rev 0 words 42/73 cer 0.290 | num 0/28 rev 0 words 42/73 cer 0.294
+TOTAL tokens=280 words=730 chars=4280
+results/txt-ara-best/main numbers exact 0/280 (0.0%), reversed 0, words exact 434/730 (59.5%), CER 0.2888
+results/txt-ara-best/fix numbers exact 0/280 (0.0%), reversed 0, words exact 434/730 (59.5%), CER 0.2895

@@ -1,0 +1,13 @@
+an_freeserif   num 22/28 rev 1 words 64/73 cer 0.096 | num 23/28 rev 0 words 66/73 cer 0.023
+an_freeserif_tilt num 20/28 rev 1 words 62/73 cer 0.114 | num 21/28 rev 0 words 64/73 cer 0.044
+an_kufi        num 16/28 rev 2 words 59/73 cer 0.152 | num 18/28 rev 0 words 61/73 cer 0.084
+an_kufi_tilt   num 15/28 rev 1 words 57/73 cer 0.166 | num 16/28 rev 0 words 58/73 cer 0.091
+an_mss         num 11/28 rev 1 words 51/73 cer 0.110 | num 12/28 rev 0 words 52/73 cer 0.098
+an_mss_tilt    num 13/28 rev 1 words 53/73 cer 0.143 | num 14/28 rev 0 words 54/73 cer 0.082
+an_naskh       num 21/28 rev 2 words 64/73 cer 0.100 | num 23/28 rev 0 words 67/73 cer 0.033
+an_naskh_tilt  num 18/28 rev 2 words 60/73 cer 0.143 | num 20/28 rev 0 words 62/73 cer 0.079
+an_sans        num 22/28 rev 1 words 62/73 cer 0.110 | num 23/28 rev 0 words 64/73 cer 0.044
+an_sans_tilt   num 18/28 rev 0 words 58/73 cer 0.143 | num 18/28 rev 0 words 59/73 cer 0.082
+TOTAL tokens=280 words=730 chars=4280
+results/txt-ara-Amiri/main numbers exact 176/280 (62.9%), reversed 12, words exact 590/730 (80.8%), CER 0.1276
+results/txt-ara-Amiri/fix numbers exact 188/280 (67.1%), reversed 0, words exact 607/730 (83.2%), CER 0.0661
