@@ -1,0 +1,37 @@
+diff --git a/src/api/pdfrenderer.cpp b/src/api/pdfrenderer.cpp
+index ff1c937..3ec71a9 100644
+--- a/src/api/pdfrenderer.cpp
++++ b/src/api/pdfrenderer.cpp
+@@ -31,6 +31,7 @@
+ #include <tesseract/renderer.h>
+ #include <algorithm> // for std::min
+ #include <cmath>
++#include <cstdlib> // for getenv
+ #include <cstring>
+ #include <fstream>   // for std::ifstream
+ #include <iterator>  // for std::begin, std::end
+@@ -654,10 +655,24 @@ char *TessPDFRenderer::GetPDFTextObjects(TessBaseAPI *api, double width, double
+ #endif
+         }
+         if (w.length > 0 && w.has_text) {
++          static const bool actual_text = getenv("TESS_ACTUALTEXT") != nullptr;
++          if (actual_text) {
++            std::string actual = "FEFF";
++            char utf16[kMaxBytesPerCodepoint];
++            for (char32 code : w.codes) {
++              if (CodepointToUtf16be(code, utf16)) {
++                actual += utf16;
++              }
++            }
++            pdf_str << "/Span <</ActualText <" << actual << ">>> BDC ";
++          }
+           double h_stretch = kCharWidth * prec(100.0 * w.length / (w.fontsize * text_len));
+           pdf_str << h_stretch << " Tz"; // horizontal stretch
+           pdf_str << " [ <" << w.text    // UTF-16BE representation
+                   << "> ] TJ";           // show the text
++          if (actual_text) {
++            pdf_str << " EMC";
++          }
+ #ifdef DEBUG_PDF
+           pdf_str << "\n";
+ #endif
