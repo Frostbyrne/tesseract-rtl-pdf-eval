@@ -4,7 +4,7 @@
   "extractor": "pdfium",
   "score": {
    "word_recall": 0.96875,
-   "line_sim": 0.9712264150943396,
+   "line_sim": 0.944811320754717,
    "line_exact": 0.6,
    "n_words": 32,
    "n_lines": 5
@@ -17,6 +17,17 @@
    "word_recall": 0.9375,
    "line_sim": 0.5407232704402516,
    "line_exact": 0.2,
+   "n_words": 32,
+   "n_lines": 5
+  }
+ },
+ {
+  "page": "ara_mixed",
+  "extractor": "pdfjs_master",
+  "score": {
+   "word_recall": 1.0,
+   "line_sim": 1.0,
+   "line_exact": 1.0,
    "n_words": 32,
    "n_lines": 5
   }
@@ -81,7 +92,7 @@
   "extractor": "pypdf",
   "score": {
    "word_recall": 0.9375,
-   "line_sim": 0.3167126859947845,
+   "line_sim": 0.3215907347752723,
    "line_exact": 0.0,
    "n_words": 32,
    "n_lines": 5
@@ -92,7 +103,7 @@
   "extractor": "pdfium",
   "score": {
    "word_recall": 0.9354838709677419,
-   "line_sim": 0.9426549865229111,
+   "line_sim": 0.9162398921832885,
    "line_exact": 0.4,
    "n_words": 31,
    "n_lines": 5
@@ -111,10 +122,21 @@
  },
  {
   "page": "ara_mixed_tilt",
+  "extractor": "pdfjs_master",
+  "score": {
+   "word_recall": 1.0,
+   "line_sim": 0.9857142857142858,
+   "line_exact": 0.8,
+   "n_words": 31,
+   "n_lines": 5
+  }
+ },
+ {
+  "page": "ara_mixed_tilt",
   "extractor": "poppler",
   "score": {
-   "word_recall": 0.8387096774193549,
-   "line_sim": 0.44113952622006003,
+   "word_recall": 0.7096774193548387,
+   "line_sim": 0.4230802270286854,
    "line_exact": 0.0,
    "n_words": 31,
    "n_lines": 5
@@ -124,8 +146,8 @@
   "page": "ara_mixed_tilt",
   "extractor": "poppler_raw",
   "score": {
-   "word_recall": 0.2903225806451613,
-   "line_sim": 0.2849240681086056,
+   "word_recall": 0.3548387096774194,
+   "line_sim": 0.2811504832029452,
    "line_exact": 0.0,
    "n_words": 31,
    "n_lines": 5
@@ -147,7 +169,7 @@
   "extractor": "ghostscript",
   "score": {
    "word_recall": 0.25806451612903225,
-   "line_sim": 0.22785599237393991,
+   "line_sim": 0.22356267930403112,
    "line_exact": 0.0,
    "n_words": 31,
    "n_lines": 5
@@ -169,7 +191,7 @@
   "extractor": "pypdf",
   "score": {
    "word_recall": 0.967741935483871,
-   "line_sim": 0.35742697170907023,
+   "line_sim": 0.36944787763241516,
    "line_exact": 0.0,
    "n_words": 31,
    "n_lines": 5
@@ -193,6 +215,17 @@
    "word_recall": 0.9811320754716981,
    "line_sim": 0.7359537314384041,
    "line_exact": 0.4,
+   "n_words": 53,
+   "n_lines": 5
+  }
+ },
+ {
+  "page": "ara_udhr",
+  "extractor": "pdfjs_master",
+  "score": {
+   "word_recall": 1.0,
+   "line_sim": 0.876923076923077,
+   "line_exact": 0.8,
    "n_words": 53,
    "n_lines": 5
   }
@@ -279,8 +312,19 @@
   "extractor": "pdfjs",
   "score": {
    "word_recall": 0.9811320754716981,
-   "line_sim": 0.3735014297737617,
+   "line_sim": 0.3633007796390609,
    "line_exact": 0.16666666666666666,
+   "n_words": 53,
+   "n_lines": 6
+  }
+ },
+ {
+  "page": "ara_udhr_tilt",
+  "extractor": "pdfjs_master",
+  "score": {
+   "word_recall": 1.0,
+   "line_sim": 1.0,
+   "line_exact": 1.0,
    "n_words": 53,
    "n_lines": 6
   }
@@ -289,8 +333,8 @@
   "page": "ara_udhr_tilt",
   "extractor": "poppler",
   "score": {
-   "word_recall": 0.6792452830188679,
-   "line_sim": 0.33790153772288245,
+   "word_recall": 0.6981132075471698,
+   "line_sim": 0.3427303349134005,
    "line_exact": 0.0,
    "n_words": 53,
    "n_lines": 6
@@ -352,6 +396,105 @@
   }
  },
  {
+  "page": "arabic",
+  "extractor": "pdfium",
+  "score": {
+   "word_recall": 0.0,
+   "line_sim": 0.0,
+   "line_exact": 0.0,
+   "n_words": 0,
+   "n_lines": 0
+  }
+ },
+ {
+  "page": "arabic",
+  "extractor": "pdfjs",
+  "score": {
+   "word_recall": 0.0,
+   "line_sim": 0.0,
+   "line_exact": 0.0,
+   "n_words": 0,
+   "n_lines": 0
+  }
+ },
+ {
+  "page": "arabic",
+  "extractor": "pdfjs_master",
+  "score": {
+   "word_recall": 0.0,
+   "line_sim": 0.0,
+   "line_exact": 0.0,
+   "n_words": 0,
+   "n_lines": 0
+  }
+ },
+ {
+  "page": "arabic",
+  "extractor": "poppler",
+  "score": {
+   "word_recall": 0.0,
+   "line_sim": 0.0,
+   "line_exact": 0.0,
+   "n_words": 0,
+   "n_lines": 0
+  }
+ },
+ {
+  "page": "arabic",
+  "extractor": "poppler_raw",
+  "score": {
+   "word_recall": 0.0,
+   "line_sim": 0.0,
+   "line_exact": 0.0,
+   "n_words": 0,
+   "n_lines": 0
+  }
+ },
+ {
+  "page": "arabic",
+  "extractor": "mupdf",
+  "score": {
+   "word_recall": 0.0,
+   "line_sim": 0.0,
+   "line_exact": 0.0,
+   "n_words": 0,
+   "n_lines": 0
+  }
+ },
+ {
+  "page": "arabic",
+  "extractor": "ghostscript",
+  "score": {
+   "word_recall": 0.0,
+   "line_sim": 0.0,
+   "line_exact": 0.0,
+   "n_words": 0,
+   "n_lines": 0
+  }
+ },
+ {
+  "page": "arabic",
+  "extractor": "pdfminer",
+  "score": {
+   "word_recall": 0.0,
+   "line_sim": 0.0,
+   "line_exact": 0.0,
+   "n_words": 0,
+   "n_lines": 0
+  }
+ },
+ {
+  "page": "arabic",
+  "extractor": "pypdf",
+  "score": {
+   "word_recall": 0.0,
+   "line_sim": 0.0,
+   "line_exact": 0.0,
+   "n_words": 0,
+   "n_lines": 0
+  }
+ },
+ {
   "page": "eng_udhr",
   "extractor": "pdfium",
   "score": {
@@ -365,6 +508,17 @@
  {
   "page": "eng_udhr",
   "extractor": "pdfjs",
+  "score": {
+   "word_recall": 1.0,
+   "line_sim": 1.0,
+   "line_exact": 1.0,
+   "n_words": 36,
+   "n_lines": 4
+  }
+ },
+ {
+  "page": "eng_udhr",
+  "extractor": "pdfjs_master",
   "score": {
    "word_recall": 1.0,
    "line_sim": 1.0,
@@ -463,6 +617,17 @@
  },
  {
   "page": "eng_udhr_tilt",
+  "extractor": "pdfjs_master",
+  "score": {
+   "word_recall": 1.0,
+   "line_sim": 1.0,
+   "line_exact": 1.0,
+   "n_words": 36,
+   "n_lines": 4
+  }
+ },
+ {
+  "page": "eng_udhr_tilt",
   "extractor": "poppler",
   "score": {
    "word_recall": 0.7222222222222222,
@@ -499,8 +664,8 @@
   "extractor": "ghostscript",
   "score": {
    "word_recall": 1.0,
-   "line_sim": 0.8168571093759098,
-   "line_exact": 0.0,
+   "line_sim": 0.8340984886862547,
+   "line_exact": 0.25,
    "n_words": 36,
    "n_lines": 4
   }
@@ -545,6 +710,17 @@
    "word_recall": 0.9761904761904762,
    "line_sim": 0.889567966280295,
    "line_exact": 0.6,
+   "n_words": 42,
+   "n_lines": 5
+  }
+ },
+ {
+  "page": "fas_udhr",
+  "extractor": "pdfjs_master",
+  "score": {
+   "word_recall": 0.9761904761904762,
+   "line_sim": 0.9972602739726029,
+   "line_exact": 0.8,
    "n_words": 42,
    "n_lines": 5
   }
@@ -639,6 +815,17 @@
  },
  {
   "page": "fas_udhr_tilt",
+  "extractor": "pdfjs_master",
+  "score": {
+   "word_recall": 0.9722222222222222,
+   "line_sim": 0.9957446808510639,
+   "line_exact": 0.8,
+   "n_words": 36,
+   "n_lines": 5
+  }
+ },
+ {
+  "page": "fas_udhr_tilt",
   "extractor": "poppler",
   "score": {
    "word_recall": 0.8611111111111112,
@@ -675,7 +862,7 @@
   "extractor": "ghostscript",
   "score": {
    "word_recall": 0.25,
-   "line_sim": 0.2688326037718135,
+   "line_sim": 0.24610441956616133,
    "line_exact": 0.0,
    "n_words": 36,
    "n_lines": 5
@@ -721,6 +908,17 @@
    "word_recall": 0.9230769230769231,
    "line_sim": 0.16901270772238514,
    "line_exact": 0.0,
+   "n_words": 26,
+   "n_lines": 5
+  }
+ },
+ {
+  "page": "heb_mixed",
+  "extractor": "pdfjs_master",
+  "score": {
+   "word_recall": 1.0,
+   "line_sim": 1.0,
+   "line_exact": 1.0,
    "n_words": 26,
    "n_lines": 5
   }
@@ -807,8 +1005,19 @@
   "extractor": "pdfjs",
   "score": {
    "word_recall": 0.9166666666666666,
-   "line_sim": 0.3422294909391684,
+   "line_sim": 0.248896157605835,
    "line_exact": 0.0,
+   "n_words": 24,
+   "n_lines": 5
+  }
+ },
+ {
+  "page": "heb_mixed_tilt",
+  "extractor": "pdfjs_master",
+  "score": {
+   "word_recall": 1.0,
+   "line_sim": 0.9933333333333334,
+   "line_exact": 0.8,
    "n_words": 24,
    "n_lines": 5
   }
@@ -817,8 +1026,8 @@
   "page": "heb_mixed_tilt",
   "extractor": "poppler",
   "score": {
-   "word_recall": 0.7083333333333334,
-   "line_sim": 0.4760166177908113,
+   "word_recall": 0.75,
+   "line_sim": 0.4872287390029325,
    "line_exact": 0.0,
    "n_words": 24,
    "n_lines": 5
@@ -897,6 +1106,17 @@
    "word_recall": 1.0,
    "line_sim": 0.6242680546519194,
    "line_exact": 0.0,
+   "n_words": 31,
+   "n_lines": 4
+  }
+ },
+ {
+  "page": "heb_udhr",
+  "extractor": "pdfjs_master",
+  "score": {
+   "word_recall": 1.0,
+   "line_sim": 1.0,
+   "line_exact": 1.0,
    "n_words": 31,
    "n_lines": 4
   }
@@ -983,8 +1203,19 @@
   "extractor": "pdfjs",
   "score": {
    "word_recall": 1.0,
-   "line_sim": 0.33144213873756406,
+   "line_sim": 0.34231170395495536,
    "line_exact": 0.0,
+   "n_words": 31,
+   "n_lines": 4
+  }
+ },
+ {
+  "page": "heb_udhr_tilt",
+  "extractor": "pdfjs_master",
+  "score": {
+   "word_recall": 1.0,
+   "line_sim": 1.0,
+   "line_exact": 1.0,
    "n_words": 31,
    "n_lines": 4
   }
@@ -1056,6 +1287,402 @@
   }
  },
  {
+  "page": "hebrew-nikud-genesis-1-2",
+  "extractor": "pdfium",
+  "score": {
+   "word_recall": 0.9817351598173516,
+   "line_sim": 0.9965163561330679,
+   "line_exact": 0.6923076923076923,
+   "n_words": 219,
+   "n_lines": 13
+  }
+ },
+ {
+  "page": "hebrew-nikud-genesis-1-2",
+  "extractor": "pdfjs",
+  "score": {
+   "word_recall": 0.8904109589041096,
+   "line_sim": 0.45162055736654483,
+   "line_exact": 0.0,
+   "n_words": 219,
+   "n_lines": 13
+  }
+ },
+ {
+  "page": "hebrew-nikud-genesis-1-2",
+  "extractor": "pdfjs_master",
+  "score": {
+   "word_recall": 0.9634703196347032,
+   "line_sim": 0.9909858070226658,
+   "line_exact": 0.5384615384615384,
+   "n_words": 219,
+   "n_lines": 13
+  }
+ },
+ {
+  "page": "hebrew-nikud-genesis-1-2",
+  "extractor": "poppler",
+  "score": {
+   "word_recall": 0.9908675799086758,
+   "line_sim": 0.9786950992524015,
+   "line_exact": 0.07692307692307693,
+   "n_words": 219,
+   "n_lines": 13
+  }
+ },
+ {
+  "page": "hebrew-nikud-genesis-1-2",
+  "extractor": "poppler_raw",
+  "score": {
+   "word_recall": 0.1415525114155251,
+   "line_sim": 0.20255112187290758,
+   "line_exact": 0.0,
+   "n_words": 219,
+   "n_lines": 13
+  }
+ },
+ {
+  "page": "hebrew-nikud-genesis-1-2",
+  "extractor": "mupdf",
+  "score": {
+   "word_recall": 0.9863013698630136,
+   "line_sim": 0.8790557662212592,
+   "line_exact": 0.6923076923076923,
+   "n_words": 219,
+   "n_lines": 13
+  }
+ },
+ {
+  "page": "hebrew-nikud-genesis-1-2",
+  "extractor": "ghostscript",
+  "score": {
+   "word_recall": 0.0273972602739726,
+   "line_sim": 0.202728267423649,
+   "line_exact": 0.0,
+   "n_words": 219,
+   "n_lines": 13
+  }
+ },
+ {
+  "page": "hebrew-nikud-genesis-1-2",
+  "extractor": "pdfminer",
+  "score": {
+   "word_recall": 0.0273972602739726,
+   "line_sim": 0.06892885997363611,
+   "line_exact": 0.0,
+   "n_words": 219,
+   "n_lines": 13
+  }
+ },
+ {
+  "page": "hebrew-nikud-genesis-1-2",
+  "extractor": "pypdf",
+  "score": {
+   "word_recall": 0.9452054794520548,
+   "line_sim": 0.475293137068156,
+   "line_exact": 0.0,
+   "n_words": 219,
+   "n_lines": 13
+  }
+ },
+ {
+  "page": "hebtypo",
+  "extractor": "pdfium",
+  "score": {
+   "word_recall": 0.9798387096774194,
+   "line_sim": 0.9909040039474822,
+   "line_exact": 0.8648648648648649,
+   "n_words": 248,
+   "n_lines": 37
+  }
+ },
+ {
+  "page": "hebtypo",
+  "extractor": "pdfjs",
+  "score": {
+   "word_recall": 0.967741935483871,
+   "line_sim": 0.7528089255290749,
+   "line_exact": 0.40540540540540543,
+   "n_words": 248,
+   "n_lines": 37
+  }
+ },
+ {
+  "page": "hebtypo",
+  "extractor": "pdfjs_master",
+  "score": {
+   "word_recall": 1.0,
+   "line_sim": 0.9972972972972972,
+   "line_exact": 0.972972972972973,
+   "n_words": 248,
+   "n_lines": 37
+  }
+ },
+ {
+  "page": "hebtypo",
+  "extractor": "poppler",
+  "score": {
+   "word_recall": 0.9798387096774194,
+   "line_sim": 0.9744437242206825,
+   "line_exact": 0.6216216216216216,
+   "n_words": 248,
+   "n_lines": 37
+  }
+ },
+ {
+  "page": "hebtypo",
+  "extractor": "poppler_raw",
+  "score": {
+   "word_recall": 0.9475806451612904,
+   "line_sim": 0.3101695581881569,
+   "line_exact": 0.0,
+   "n_words": 248,
+   "n_lines": 37
+  }
+ },
+ {
+  "page": "hebtypo",
+  "extractor": "mupdf",
+  "score": {
+   "word_recall": 0.9475806451612904,
+   "line_sim": 0.8539402026967525,
+   "line_exact": 0.4864864864864865,
+   "n_words": 248,
+   "n_lines": 37
+  }
+ },
+ {
+  "page": "hebtypo",
+  "extractor": "ghostscript",
+  "score": {
+   "word_recall": 0.07661290322580645,
+   "line_sim": 0.26092959442315194,
+   "line_exact": 0.0,
+   "n_words": 248,
+   "n_lines": 37
+  }
+ },
+ {
+  "page": "hebtypo",
+  "extractor": "pdfminer",
+  "score": {
+   "word_recall": 0.07661290322580645,
+   "line_sim": 0.02603055837208491,
+   "line_exact": 0.0,
+   "n_words": 248,
+   "n_lines": 37
+  }
+ },
+ {
+  "page": "hebtypo",
+  "extractor": "pypdf",
+  "score": {
+   "word_recall": 0.967741935483871,
+   "line_sim": 0.7423375232177465,
+   "line_exact": 0.40540540540540543,
+   "n_words": 248,
+   "n_lines": 37
+  }
+ },
+ {
+  "page": "issue_fatiha",
+  "extractor": "pdfium",
+  "score": {
+   "word_recall": 1.0,
+   "line_sim": 1.0,
+   "line_exact": 1.0,
+   "n_words": 162,
+   "n_lines": 21
+  }
+ },
+ {
+  "page": "issue_fatiha",
+  "extractor": "pdfjs",
+  "score": {
+   "word_recall": 1.0,
+   "line_sim": 0.9732142857142857,
+   "line_exact": 0.9523809523809523,
+   "n_words": 162,
+   "n_lines": 21
+  }
+ },
+ {
+  "page": "issue_fatiha",
+  "extractor": "pdfjs_master",
+  "score": {
+   "word_recall": 1.0,
+   "line_sim": 0.9726190476190476,
+   "line_exact": 0.9523809523809523,
+   "n_words": 162,
+   "n_lines": 21
+  }
+ },
+ {
+  "page": "issue_fatiha",
+  "extractor": "poppler",
+  "score": {
+   "word_recall": 1.0,
+   "line_sim": 0.9833333333333333,
+   "line_exact": 0.9523809523809523,
+   "n_words": 162,
+   "n_lines": 21
+  }
+ },
+ {
+  "page": "issue_fatiha",
+  "extractor": "poppler_raw",
+  "score": {
+   "word_recall": 0.9938271604938271,
+   "line_sim": 0.3961595889004789,
+   "line_exact": 0.0,
+   "n_words": 162,
+   "n_lines": 21
+  }
+ },
+ {
+  "page": "issue_fatiha",
+  "extractor": "mupdf",
+  "score": {
+   "word_recall": 1.0,
+   "line_sim": 1.0,
+   "line_exact": 1.0,
+   "n_words": 162,
+   "n_lines": 21
+  }
+ },
+ {
+  "page": "issue_fatiha",
+  "extractor": "ghostscript",
+  "score": {
+   "word_recall": 0.07407407407407407,
+   "line_sim": 0.28812935833413894,
+   "line_exact": 0.0,
+   "n_words": 162,
+   "n_lines": 21
+  }
+ },
+ {
+  "page": "issue_fatiha",
+  "extractor": "pdfminer",
+  "score": {
+   "word_recall": 0.07407407407407407,
+   "line_sim": 0.043565212691205904,
+   "line_exact": 0.0,
+   "n_words": 162,
+   "n_lines": 21
+  }
+ },
+ {
+  "page": "issue_fatiha",
+  "extractor": "pypdf",
+  "score": {
+   "word_recall": 1.0,
+   "line_sim": 1.0,
+   "line_exact": 1.0,
+   "n_words": 162,
+   "n_lines": 21
+  }
+ },
+ {
+  "page": "issue_test_ara",
+  "extractor": "pdfium",
+  "score": {
+   "word_recall": 1.0,
+   "line_sim": 0.7428571428571429,
+   "line_exact": 0.5,
+   "n_words": 12,
+   "n_lines": 4
+  }
+ },
+ {
+  "page": "issue_test_ara",
+  "extractor": "pdfjs",
+  "score": {
+   "word_recall": 1.0,
+   "line_sim": 0.44545454545454544,
+   "line_exact": 0.25,
+   "n_words": 12,
+   "n_lines": 4
+  }
+ },
+ {
+  "page": "issue_test_ara",
+  "extractor": "pdfjs_master",
+  "score": {
+   "word_recall": 1.0,
+   "line_sim": 0.8166666666666667,
+   "line_exact": 0.75,
+   "n_words": 12,
+   "n_lines": 4
+  }
+ },
+ {
+  "page": "issue_test_ara",
+  "extractor": "poppler",
+  "score": {
+   "word_recall": 1.0,
+   "line_sim": 0.8166666666666667,
+   "line_exact": 0.5,
+   "n_words": 12,
+   "n_lines": 4
+  }
+ },
+ {
+  "page": "issue_test_ara",
+  "extractor": "poppler_raw",
+  "score": {
+   "word_recall": 1.0,
+   "line_sim": 0.352972027972028,
+   "line_exact": 0.0,
+   "n_words": 12,
+   "n_lines": 4
+  }
+ },
+ {
+  "page": "issue_test_ara",
+  "extractor": "mupdf",
+  "score": {
+   "word_recall": 1.0,
+   "line_sim": 0.7958333333333333,
+   "line_exact": 0.5,
+   "n_words": 12,
+   "n_lines": 4
+  }
+ },
+ {
+  "page": "issue_test_ara",
+  "extractor": "ghostscript",
+  "score": {
+   "word_recall": 0.0,
+   "line_sim": 0.21363636363636362,
+   "line_exact": 0.0,
+   "n_words": 12,
+   "n_lines": 4
+  }
+ },
+ {
+  "page": "issue_test_ara",
+  "extractor": "pdfminer",
+  "score": {
+   "word_recall": 0.0,
+   "line_sim": 0.14230769230769227,
+   "line_exact": 0.0,
+   "n_words": 12,
+   "n_lines": 4
+  }
+ },
+ {
+  "page": "issue_test_ara",
+  "extractor": "pypdf",
+  "score": {
+   "word_recall": 1.0,
+   "line_sim": 0.9166666666666667,
+   "line_exact": 0.75,
+   "n_words": 12,
+   "n_lines": 4
+  }
+ },
+ {
   "page": "urd_udhr",
   "extractor": "pdfium",
   "score": {
@@ -1069,6 +1696,17 @@
  {
   "page": "urd_udhr",
   "extractor": "pdfjs",
+  "score": {
+   "word_recall": 1.0,
+   "line_sim": 1.0,
+   "line_exact": 1.0,
+   "n_words": 33,
+   "n_lines": 3
+  }
+ },
+ {
+  "page": "urd_udhr",
+  "extractor": "pdfjs_master",
   "score": {
    "word_recall": 1.0,
    "line_sim": 1.0,
@@ -1159,8 +1797,19 @@
   "extractor": "pdfjs",
   "score": {
    "word_recall": 1.0,
-   "line_sim": 0.1711775008145976,
+   "line_sim": 0.16059282339524275,
    "line_exact": 0.0,
+   "n_words": 33,
+   "n_lines": 3
+  }
+ },
+ {
+  "page": "urd_udhr_tilt",
+  "extractor": "pdfjs_master",
+  "score": {
+   "word_recall": 1.0,
+   "line_sim": 1.0,
+   "line_exact": 1.0,
    "n_words": 33,
    "n_lines": 3
   }
@@ -1229,446 +1878,6 @@
    "line_exact": 1.0,
    "n_words": 33,
    "n_lines": 3
-  }
- },
- {
-  "page": "arabic",
-  "extractor": "pdfium",
-  "score": {
-   "word_recall": 0.0,
-   "line_sim": 0.0,
-   "line_exact": 0.0,
-   "n_words": 0,
-   "n_lines": 0
-  }
- },
- {
-  "page": "arabic",
-  "extractor": "pdfjs",
-  "score": {
-   "word_recall": 0.0,
-   "line_sim": 0.0,
-   "line_exact": 0.0,
-   "n_words": 0,
-   "n_lines": 0
-  }
- },
- {
-  "page": "arabic",
-  "extractor": "poppler",
-  "score": {
-   "word_recall": 0.0,
-   "line_sim": 0.0,
-   "line_exact": 0.0,
-   "n_words": 0,
-   "n_lines": 0
-  }
- },
- {
-  "page": "arabic",
-  "extractor": "poppler_raw",
-  "score": {
-   "word_recall": 0.0,
-   "line_sim": 0.0,
-   "line_exact": 0.0,
-   "n_words": 0,
-   "n_lines": 0
-  }
- },
- {
-  "page": "arabic",
-  "extractor": "mupdf",
-  "score": {
-   "word_recall": 0.0,
-   "line_sim": 0.0,
-   "line_exact": 0.0,
-   "n_words": 0,
-   "n_lines": 0
-  }
- },
- {
-  "page": "arabic",
-  "extractor": "ghostscript",
-  "score": {
-   "word_recall": 0.0,
-   "line_sim": 0.0,
-   "line_exact": 0.0,
-   "n_words": 0,
-   "n_lines": 0
-  }
- },
- {
-  "page": "arabic",
-  "extractor": "pdfminer",
-  "score": {
-   "word_recall": 0.0,
-   "line_sim": 0.0,
-   "line_exact": 0.0,
-   "n_words": 0,
-   "n_lines": 0
-  }
- },
- {
-  "page": "arabic",
-  "extractor": "pypdf",
-  "score": {
-   "word_recall": 0.0,
-   "line_sim": 0.0,
-   "line_exact": 0.0,
-   "n_words": 0,
-   "n_lines": 0
-  }
- },
- {
-  "page": "hebrew-nikud-genesis-1-2",
-  "extractor": "pdfium",
-  "score": {
-   "word_recall": 0.9817351598173516,
-   "line_sim": 0.9965163561330679,
-   "line_exact": 0.6923076923076923,
-   "n_words": 219,
-   "n_lines": 13
-  }
- },
- {
-  "page": "hebrew-nikud-genesis-1-2",
-  "extractor": "pdfjs",
-  "score": {
-   "word_recall": 0.8904109589041096,
-   "line_sim": 0.452427495402627,
-   "line_exact": 0.0,
-   "n_words": 219,
-   "n_lines": 13
-  }
- },
- {
-  "page": "hebrew-nikud-genesis-1-2",
-  "extractor": "poppler",
-  "score": {
-   "word_recall": 0.9908675799086758,
-   "line_sim": 0.960818609544926,
-   "line_exact": 0.0,
-   "n_words": 219,
-   "n_lines": 13
-  }
- },
- {
-  "page": "hebrew-nikud-genesis-1-2",
-  "extractor": "poppler_raw",
-  "score": {
-   "word_recall": 0.1415525114155251,
-   "line_sim": 0.20211630489132798,
-   "line_exact": 0.0,
-   "n_words": 219,
-   "n_lines": 13
-  }
- },
- {
-  "page": "hebrew-nikud-genesis-1-2",
-  "extractor": "mupdf",
-  "score": {
-   "word_recall": 0.9863013698630136,
-   "line_sim": 0.8790557662212592,
-   "line_exact": 0.6923076923076923,
-   "n_words": 219,
-   "n_lines": 13
-  }
- },
- {
-  "page": "hebrew-nikud-genesis-1-2",
-  "extractor": "ghostscript",
-  "score": {
-   "word_recall": 0.0273972602739726,
-   "line_sim": 0.202728267423649,
-   "line_exact": 0.0,
-   "n_words": 219,
-   "n_lines": 13
-  }
- },
- {
-  "page": "hebrew-nikud-genesis-1-2",
-  "extractor": "pdfminer",
-  "score": {
-   "word_recall": 0.0273972602739726,
-   "line_sim": 0.06892885997363611,
-   "line_exact": 0.0,
-   "n_words": 219,
-   "n_lines": 13
-  }
- },
- {
-  "page": "hebrew-nikud-genesis-1-2",
-  "extractor": "pypdf",
-  "score": {
-   "word_recall": 0.9452054794520548,
-   "line_sim": 0.47626196341288274,
-   "line_exact": 0.0,
-   "n_words": 219,
-   "n_lines": 13
-  }
- },
- {
-  "page": "hebtypo",
-  "extractor": "pdfium",
-  "score": {
-   "word_recall": 0.9798387096774194,
-   "line_sim": 0.9909040039474822,
-   "line_exact": 0.8648648648648649,
-   "n_words": 248,
-   "n_lines": 37
-  }
- },
- {
-  "page": "hebtypo",
-  "extractor": "pdfjs",
-  "score": {
-   "word_recall": 0.967741935483871,
-   "line_sim": 0.7528089255290749,
-   "line_exact": 0.40540540540540543,
-   "n_words": 248,
-   "n_lines": 37
-  }
- },
- {
-  "page": "hebtypo",
-  "extractor": "poppler",
-  "score": {
-   "word_recall": 0.9798387096774194,
-   "line_sim": 0.9744437242206825,
-   "line_exact": 0.6216216216216216,
-   "n_words": 248,
-   "n_lines": 37
-  }
- },
- {
-  "page": "hebtypo",
-  "extractor": "poppler_raw",
-  "score": {
-   "word_recall": 0.9475806451612904,
-   "line_sim": 0.3101695581881569,
-   "line_exact": 0.0,
-   "n_words": 248,
-   "n_lines": 37
-  }
- },
- {
-  "page": "hebtypo",
-  "extractor": "mupdf",
-  "score": {
-   "word_recall": 0.9475806451612904,
-   "line_sim": 0.8539402026967525,
-   "line_exact": 0.4864864864864865,
-   "n_words": 248,
-   "n_lines": 37
-  }
- },
- {
-  "page": "hebtypo",
-  "extractor": "ghostscript",
-  "score": {
-   "word_recall": 0.07661290322580645,
-   "line_sim": 0.26092959442315194,
-   "line_exact": 0.0,
-   "n_words": 248,
-   "n_lines": 37
-  }
- },
- {
-  "page": "hebtypo",
-  "extractor": "pdfminer",
-  "score": {
-   "word_recall": 0.07661290322580645,
-   "line_sim": 0.02603055837208491,
-   "line_exact": 0.0,
-   "n_words": 248,
-   "n_lines": 37
-  }
- },
- {
-  "page": "hebtypo",
-  "extractor": "pypdf",
-  "score": {
-   "word_recall": 0.967741935483871,
-   "line_sim": 0.7421826114349276,
-   "line_exact": 0.40540540540540543,
-   "n_words": 248,
-   "n_lines": 37
-  }
- },
- {
-  "page": "issue_fatiha",
-  "extractor": "pdfium",
-  "score": {
-   "word_recall": 1.0,
-   "line_sim": 1.0,
-   "line_exact": 1.0,
-   "n_words": 162,
-   "n_lines": 21
-  }
- },
- {
-  "page": "issue_fatiha",
-  "extractor": "pdfjs",
-  "score": {
-   "word_recall": 1.0,
-   "line_sim": 0.9732142857142857,
-   "line_exact": 0.9523809523809523,
-   "n_words": 162,
-   "n_lines": 21
-  }
- },
- {
-  "page": "issue_fatiha",
-  "extractor": "poppler",
-  "score": {
-   "word_recall": 1.0,
-   "line_sim": 0.980952380952381,
-   "line_exact": 0.9523809523809523,
-   "n_words": 162,
-   "n_lines": 21
-  }
- },
- {
-  "page": "issue_fatiha",
-  "extractor": "poppler_raw",
-  "score": {
-   "word_recall": 0.9938271604938271,
-   "line_sim": 0.3951800831741378,
-   "line_exact": 0.0,
-   "n_words": 162,
-   "n_lines": 21
-  }
- },
- {
-  "page": "issue_fatiha",
-  "extractor": "mupdf",
-  "score": {
-   "word_recall": 1.0,
-   "line_sim": 0.9833333333333333,
-   "line_exact": 0.9523809523809523,
-   "n_words": 162,
-   "n_lines": 21
-  }
- },
- {
-  "page": "issue_fatiha",
-  "extractor": "ghostscript",
-  "score": {
-   "word_recall": 0.07407407407407407,
-   "line_sim": 0.28812935833413894,
-   "line_exact": 0.0,
-   "n_words": 162,
-   "n_lines": 21
-  }
- },
- {
-  "page": "issue_fatiha",
-  "extractor": "pdfminer",
-  "score": {
-   "word_recall": 0.07407407407407407,
-   "line_sim": 0.043565212691205904,
-   "line_exact": 0.0,
-   "n_words": 162,
-   "n_lines": 21
-  }
- },
- {
-  "page": "issue_fatiha",
-  "extractor": "pypdf",
-  "score": {
-   "word_recall": 1.0,
-   "line_sim": 1.0,
-   "line_exact": 1.0,
-   "n_words": 162,
-   "n_lines": 21
-  }
- },
- {
-  "page": "issue_test_ara",
-  "extractor": "pdfium",
-  "score": {
-   "word_recall": 1.0,
-   "line_sim": 0.7428571428571429,
-   "line_exact": 0.5,
-   "n_words": 12,
-   "n_lines": 4
-  }
- },
- {
-  "page": "issue_test_ara",
-  "extractor": "pdfjs",
-  "score": {
-   "word_recall": 1.0,
-   "line_sim": 0.4662878787878788,
-   "line_exact": 0.25,
-   "n_words": 12,
-   "n_lines": 4
-  }
- },
- {
-  "page": "issue_test_ara",
-  "extractor": "poppler",
-  "score": {
-   "word_recall": 1.0,
-   "line_sim": 0.7291666666666666,
-   "line_exact": 0.5,
-   "n_words": 12,
-   "n_lines": 4
-  }
- },
- {
-  "page": "issue_test_ara",
-  "extractor": "poppler_raw",
-  "score": {
-   "word_recall": 1.0,
-   "line_sim": 0.352972027972028,
-   "line_exact": 0.0,
-   "n_words": 12,
-   "n_lines": 4
-  }
- },
- {
-  "page": "issue_test_ara",
-  "extractor": "mupdf",
-  "score": {
-   "word_recall": 1.0,
-   "line_sim": 0.7958333333333333,
-   "line_exact": 0.5,
-   "n_words": 12,
-   "n_lines": 4
-  }
- },
- {
-  "page": "issue_test_ara",
-  "extractor": "ghostscript",
-  "score": {
-   "word_recall": 0.0,
-   "line_sim": 0.21363636363636362,
-   "line_exact": 0.0,
-   "n_words": 12,
-   "n_lines": 4
-  }
- },
- {
-  "page": "issue_test_ara",
-  "extractor": "pdfminer",
-  "score": {
-   "word_recall": 0.0,
-   "line_sim": 0.14230769230769227,
-   "line_exact": 0.0,
-   "n_words": 12,
-   "n_lines": 4
-  }
- },
- {
-  "page": "issue_test_ara",
-  "extractor": "pypdf",
-  "score": {
-   "word_recall": 1.0,
-   "line_sim": 0.9166666666666667,
-   "line_exact": 0.75,
-   "n_words": 12,
-   "n_lines": 4
   }
  }
 ]

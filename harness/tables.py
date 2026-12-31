@@ -5,7 +5,7 @@ Usage: python tables.py RUNDIR [RUNDIR ...]   (each RUNDIR holds scores.json wit
 import json
 import sys
 
-VIEWERS = [("pdfium", "PDFium (Chrome, Edge)"), ("pdfjs", "pdf.js (Firefox)"), ("poppler", "Poppler (Evince, Okular, pdftotext)"),
+VIEWERS = [("pdfium", "PDFium (Chrome, Edge)"), ("pdfjs", "pdf.js 6.5.438 (current release)"), ("pdfjs_master", "pdf.js master (unreleased, 2026-12-30)"), ("poppler", "Poppler (Evince, Okular, pdftotext)"),
            ("mupdf", "MuPDF (SumatraPDF, mupdf)"), ("pypdf", "pypdf"), ("ghostscript", "Ghostscript txtwrite"),
            ("pdfminer", "pdfminer.six (pdfplumber)")]
 

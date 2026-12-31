@@ -23,7 +23,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 TESSDATA = os.path.expanduser("~/tess-rtl/tessdata")
 LANGS = {"ara_mixed": "ara+eng", "heb_mixed": "heb+eng", "ara": "ara", "heb": "heb", "fas": "fas",
          "urd": "urd", "eng": "eng", "arabic": "ara", "hebrew": "heb", "hebtypo": "heb", "issue": "ara"}
-EXTRACTORS = ["pdfium", "pdfjs", "poppler", "poppler_raw", "mupdf", "ghostscript", "pdfminer", "pypdf"]
+EXTRACTORS = ["pdfium", "pdfjs", "pdfjs_master", "poppler", "poppler_raw", "mupdf", "ghostscript", "pdfminer", "pypdf"]
 BIDI_CTRL = re.compile("[‎‏‪-‮⁦-⁩؜]")
 
 
@@ -81,6 +81,8 @@ def extract(pdf, name):
         return ex_cmd(["gs", "-q", "-dNOPAUSE", "-dBATCH", "-dSAFER", "-sDEVICE=txtwrite", "-sOutputFile=-", pdf])
     if name == "pdfjs":
         return ex_cmd(["node", os.path.join(HERE, "js", "extract_pdfjs.mjs"), pdf])
+    if name == "pdfjs_master":  # pdf.js built from mozilla/pdf.js master (unreleased)
+        return ex_cmd(["node", os.path.join(HERE, "js", "extract_pdfjs_master.mjs"), pdf])
     raise ValueError(name)
 
 

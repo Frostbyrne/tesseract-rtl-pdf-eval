@@ -1,5 +1,5 @@
 import json, sys
-VIEW = [("pdfium","PDFium (Chrome, Edge)"),("pdfjs","pdf.js (Firefox, paperless-ngx viewer)"),("poppler","Poppler (Evince, Okular, pdftotext)"),
+VIEW = [("pdfium","PDFium (Chrome, Edge)"),("pdfjs","pdf.js 6.5.438 (current release)"),("pdfjs_master","pdf.js master (unreleased)"),("poppler","Poppler (Evince, Okular, pdftotext)"),
         ("mupdf","MuPDF (SumatraPDF)"),("pypdf","pypdf"),("ghostscript","Ghostscript txtwrite"),("pdfminer","pdfminer.six")]
 a = json.load(open(sys.argv[1])); b = json.load(open(sys.argv[2]))
 groups = [("synthetic, straight", lambda p: not p.startswith(('eng','arabic','hebrew','hebtypo','issue')) and not p.endswith('_tilt')),
