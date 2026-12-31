@@ -18,7 +18,8 @@ viewers:
 | Engine | Used by |
 |---|---|
 | PDFium (pypdfium2) | Chrome, Edge |
-| pdf.js 6.5 (`getTextContent`, items joined in order) | Firefox |
+| pdf.js 6.5.438 (`getTextContent`, items joined in order) | Firefox (current release) |
+| pdf.js `master` as of 2026-12-30 (built from source; set `PDFJS_MASTER`) | future Firefox; RTL extraction was reworked in December 2026 |
 | Poppler `pdftotext` (and `-raw`) | Evince, Okular |
 | MuPDF (PyMuPDF) | SumatraPDF, mupdf |
 | pypdf, pdfminer.six | Python pipelines (pdfplumber uses pdfminer) |
@@ -45,6 +46,7 @@ On real scans (5 pages, Hebrew and Arabic), the share of words found changes as 
 - pypdf: 5.6% → 97.9%
 - Poppler: 92.5% → 99.4%
 - PDFium: 99.4% → 99.2% (unchanged in effect)
+- pdf.js `master` (unreleased): 97.9% → 98.9%, with exact lines 66.9% → 78.0% (on tilted synthetic pages, exact lines go from 0% to 100%)
 
 Exact lines rise from 0% to between 55% and 89% in pdf.js, MuPDF and pypdf.
 
