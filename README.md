@@ -1,10 +1,21 @@
 # Right-to-left text in Tesseract's searchable PDFs: evaluation
 
-This repository holds the measurements behind a proposed fix for
-[tesseract-ocr/tesseract#238](https://github.com/tesseract-ocr/tesseract/issues/238).
-The issue, open since 2016, is that the invisible text layer of PDFs which Tesseract makes from
-Arabic, Hebrew, Persian or Urdu scans comes out reversed or scrambled in most PDF viewers. Search,
-copy and paste, and screen readers are affected.
+This repository holds the measurements behind the fix for
+[tesseract-ocr/tesseract#238](https://github.com/tesseract-ocr/tesseract/issues/238), open since 2016:
+the invisible text layer of PDFs that Tesseract makes from Arabic, Hebrew, Persian or Urdu scans
+came out reversed or scrambled in most PDF viewers, which broke search, copy and paste, and screen
+readers.
+
+**Status:**
+- The fix, [tesseract#4867](https://github.com/tesseract-ocr/tesseract/pull/4867), was merged on
+  2026-12-31 and ships with the next Tesseract release. On real scans, the share of words found went
+  from 5.6% to 98% in pdf.js, from 5% to 97% in MuPDF and from 92.5% to 99.4% in Poppler. Apple
+  Preview finds 100% instead of 2–5%.
+- Follow-ups:
+  - [tesseract#4868](https://github.com/tesseract-ocr/tesseract/pull/4868): Arabic-Indic numbers
+    in reading order, in every output format ([numbers/](numbers/README.md)).
+  - [OCRmyPDF#1892](https://github.com/ocrmypdf/OCRmyPDF/pull/1892): the same for OCRmyPDF's own
+    renderer ([ocrmypdf/](ocrmypdf/README.md)).
 
 *Prepared by an AI agent (Claude, Anthropic) operating the GitHub account Frostbyrne on behalf of
 its owner.*
